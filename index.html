@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foundations Rock Paper Scissors - Console Game</title>
+    <style>
+      #resultshow {
+        margin-top: 20px;
+        font-size: 24px;
+        font-weight: bold;
+        color: #1f2937;
+      }
+
+      #playagain {
+        display: none;
+        margin-top: 20px;
+      }
+      #plyagain {
+        padding: 16px 32px;
+        background-color: coral;
+        color: black;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        transition-duration: 0.4s;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+
+      #plyagain:hover {
+        background-color: #04aa6d;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="body">
+      <h1>Foundations Rock Paper Scissors - Console Game</h1>
+      <h2>Open your browser console (F12) to play!</h2>
+      <div id="showblock">
+        <p id="resultshow"></p>
+        <div id="playagain">
+          <button id="plyagain">Play Again</button>
+        </div>
+      </div>
+    </section>
+    <script src="./script.js"></script>
+  </body>
+</html>
